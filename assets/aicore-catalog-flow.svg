@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="94" viewBox="0 0 720 94" role="img" aria-labelledby="title desc">
+  <title id="title">AICore catalog search</title>
+  <desc id="desc">The model extracts criteria, the catalog module validates them, and Elasticsearch runs the query.</desc>
+
+  <g fill="#17263D" stroke="#526A88" stroke-width="1.5">
+    <rect x="1" y="5" width="213" height="84" rx="15"/>
+    <rect x="253.5" y="5" width="213" height="84" rx="15"/>
+    <rect x="506" y="5" width="213" height="84" rx="15"/>
+  </g>
+  <g fill="none" stroke="#7387A0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M221 47h24m-8-7 8 7-8 7"/>
+    <path d="M474 47h24m-8-7 8 7-8 7"/>
+  </g>
+  <g fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m32 37-9 10 9 10m15-20 9 10-9 10m-3-24-9 28" stroke="#ACBFFF"/>
+    <path d="M276 35h25v25h-25zm5 12 5 5 10-11" stroke="#A5EAD9"/>
+    <g stroke="#ACBFFF">
+      <circle cx="539" cy="44" r="11"/>
+      <path d="m547 52 10 10"/>
+    </g>
+  </g>
+  <g fill="#F1F6FF" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="36" font-weight="600" letter-spacing="-.75">
+    <text x="69" y="59">Extract</text>
+    <text x="315" y="59">Validate</text>
+    <text x="568" y="59">Search</text>
+  </g>
+</svg>

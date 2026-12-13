@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>Automated testing</title>
+  <rect x=".5" y=".5" width="31" height="31" rx="7" fill="#17263D" stroke="#526A88"/>
+  <g fill="none" stroke="#ACBFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="8" y="8" width="16" height="16" rx="3"/>
+    <path d="m12 16 2.8 2.8 5.2-5.7"/>
+  </g>
+</svg>
