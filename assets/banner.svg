@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="244" viewBox="0 0 1120 244" role="img" aria-labelledby="title">
+  <title id="title">BugFactoryX</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="0">
+      <stop stop-color="#0E1726"/>
+      <stop offset="1" stop-color="#162945"/>
+    </linearGradient>
+    <radialGradient id="field" cx="82%" cy="47%" r="58%">
+      <stop stop-color="#385983" stop-opacity=".54"/>
+      <stop offset="1" stop-color="#233756" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="module" x2=".8" y2="1">
+      <stop stop-color="#233B5B"/>
+      <stop offset="1" stop-color="#15253E"/>
+    </linearGradient>
+    <linearGradient id="signal" x2="1" y2=".24">
+      <stop stop-color="#A2B8FF"/>
+      <stop offset="1" stop-color="#A5EAD9"/>
+    </linearGradient>
+    <pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#93A9CC"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="1118" height="242" rx="25"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <path d="M0 0h1120v244H0z" fill="url(#background)"/>
+    <path d="M0 0h1120v244H0z" fill="url(#field)"/>
+    <path d="M631 0h489v244H588z" fill="url(#grid)" opacity=".26"/>
+
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M670 172h64l54-28m-105 50h66l45-24m15 50h-29m225-153 48-25h42m-87 119 48 26h54m-104-1 35 19h27" stroke="#526C91" stroke-width="1.5" opacity=".72"/>
+      <path d="M660 146h63l63-33m216-21 51-27h42" stroke="#7894CA" stroke-width="2"/>
+      <path d="M777 107v43l115 62 115-62v-43" fill="#172A44" stroke="#6480A9" stroke-width="1.5"/>
+      <path d="M777 128l115 62 115-62M892 168v44" stroke="#6F8BB1" stroke-width="1.5"/>
+      <path d="m777 107 115-62 115 62-115 62z" fill="url(#module)" stroke="#92ACD8" stroke-width="2"/>
+      <path d="m810 107 82-44 82 44-82 44z" stroke="#6B88B5" stroke-width="1.5"/>
+      <path d="m843 107 49-26 49 26-49 26z" fill="#243F5B" stroke="url(#signal)" stroke-width="2"/>
+      <path d="m875 107 17-9 17 9-17 9z" fill="#C0F2E6" stroke="none"/>
+      <path d="M719 146h23m278-62 33-19h24" stroke="url(#signal)" stroke-width="2"/>
+    </g>
+    <circle cx="660" cy="146" r="4" fill="#A2B8FF"/>
+    <circle cx="1095" cy="65" r="4" fill="#A5EAD9"/>
+    <circle cx="670" cy="172" r="2.5" fill="#7894CA"/>
+    <circle cx="1068" cy="205" r="2.5" fill="#7894CA"/>
+
+    <text x="64" y="145" fill="#F1F6FF" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="78" font-weight="650" letter-spacing="-2.8">BugFactoryX</text>
+    <path d="M68 185h42" fill="none" stroke="#A2B8FF" stroke-width="4" stroke-linecap="round"/>
+    <path d="M120 185h114" fill="none" stroke="#5A7398" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <rect x="1" y="1" width="1118" height="242" rx="25" fill="none" stroke="#506380" stroke-width="1.5"/>
+</svg>
