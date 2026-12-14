@@ -2,17 +2,17 @@
 
 # Igor Nichenko
 
-**Software Developer & AI Engineer**
+**Software Engineer & AI Engineer**
 
-I have 7+ years of software development experience. My work focuses on .NET applications and LLM engineering.
+BugFactoryX is where I share my work in .NET engineering, software architecture, and AI engineering. I have 7+ years of software development experience, and my work spans backend and full-stack development.
 
-[CV (PDF)](https://www.pumpcore.eu/cv) · [Project portfolio](#selected-projects)
+[CV (PDF)](https://www.pumpcore.eu/cv) · [LinkedIn](https://www.linkedin.com/in/igor-nicsenko-a3558a1a9) · [Project portfolio](#selected-projects)
 
 ## Selected projects
 
 ### [AICore](https://github.com/BugFactoryX/AICore)
 
-**Modular LLM orchestration in .NET.** The catalog module turns natural-language requests into structured search criteria, checks them against user input and catalog rules, and queries Elasticsearch.
+**Modular LLM orchestration in .NET 10.** The catalog module turns natural-language requests into structured search criteria, checks them against user input and catalog rules, and queries Elasticsearch.
 
 ![AICore catalog search flow from extracting criteria to validating them and querying Elasticsearch.](assets/aicore-catalog-flow.svg)
 
@@ -24,7 +24,7 @@ OpenAI and Ollama share a model interface. The CLI and stdio Model Context Proto
 
 **[DesignPatterns](https://github.com/BugFactoryX/DesignPatterns)** · An offline console guide with 38 runnable C# examples, including all 23 Gang of Four patterns. Lessons pair code with diagrams and exercises.
 
-**[UserManagement](https://github.com/BugFactoryX/UserManagement)** · A Blazor Interactive Server demo with cookie sign-in, user CRUD, CSV persistence, and XML export.
+**[UserManagement](https://github.com/BugFactoryX/UserManagement)** · A .NET 10 Blazor Interactive Server demo with cookie sign-in, user management, CSV persistence, and XML export.
 
 **[RecaptchaSpamDefense](https://github.com/BugFactoryX/RecaptchaSpamDefense)** · A .NET library and ASP.NET Core MVC demo for server-side Google reCAPTCHA v2 and v3 verification, with optional honeypot and rate limiting.
 
